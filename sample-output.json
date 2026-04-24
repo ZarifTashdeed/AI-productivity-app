@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "video_title": "The Psychology of Productivity: Why Willpower Fails",
+    "user_goal": "Learn how to maintain focus during deep work sessions",
+    "transcript_length_words": 4200,
+    "processing_timestamp": "2024-04-20T14:32:00Z",
+    "bedrock_model": "Claude 3 Sonnet"
+  },
+  "outputs": {
+    "summary": {
+      "type": "narrative",
+      "content": "This video explores why traditional willpower-based approaches to productivity fail and what actually works according to neuroscience. It covers how our brains deplete willpower over the day, why environment matters more than motivation, and how systems and triggers (not discipline) drive consistent behavior. The speaker argues that the modern productivity obsession is often misguided — the goal isn't to do more, but to do the right things with less friction.",
+      "length_words": 67,
+      "reading_time_minutes": 1
+    },
+    "key_takeaways": {
+      "type": "bullet_points",
+      "count": 5,
+      "items": [
+        "Willpower is finite and depletes throughout the day — don't rely on motivation for important tasks",
+        "Environment design beats motivation — remove friction for good behaviors, add friction for bad ones",
+        "Triggers and systems matter more than discipline — use external cues to automate behavior",
+        "Deep work requires protecting attention as a resource — treat your focus window like a scarce asset",
+        "Most productivity advice is backward — the goal is to do fewer, more important things well"
+      ]
+    },
+    "personal_ctas": {
+      "type": "action_items",
+      "count": 5,
+      "timeline_days": 7,
+      "items": [
+        {
+          "priority": 1,
+          "action": "Audit your environment this week",
+          "detail": "identify one friction point preventing your best work and remove it",
+          "urgency": "immediate"
+        },
+        {
+          "priority": 2,
+          "action": "Design one trigger system",
+          "detail": "pick one high-impact behavior (e.g., morning deep work) and anchor it to an existing routine",
+          "urgency": "this week"
+        },
+        {
+          "priority": 3,
+          "action": "Protect your peak mental hours",
+          "detail": "calendar-block your best 2-3 hours and treat them as non-negotiable for important work",
+          "urgency": "immediate"
+        },
+        {
+          "priority": 4,
+          "action": "Eliminate one thing",
+          "detail": "review your to-do list and remove one low-impact task that drains energy",
+          "urgency": "this week"
+        },
+        {
+          "priority": 5,
+          "action": "Test this for one week",
+          "detail": "apply these insights for 5 working days and journal what shifts in your output quality",
+          "urgency": "ongoing"
+        }
+      ]
+    },
+    "visual_learning_map": {
+      "type": "ascii_flowchart",
+      "description": "Visual representation of problem → root cause → solution → result",
+      "structure": {
+        "problem": "Productivity Myth (Willpower-Based Approach)",
+        "consequence": "Fails Over Time",
+        "root_causes": [
+          "Brain fatigue throughout day",
+          "Decision exhaustion",
+          "Emotion & stress override"
+        ],
+        "solution_pillars": [
+          "Design your space (friction/removal)",
+          "Create automated behaviors (triggers)",
+          "Protect attention (schedule ruthlessly)"
+        ],
+        "outcome": "Consistent Output (Not Motivation)"
+      }
+    },
+    "smart_checklist": {
+      "type": "actionable_checklist",
+      "count": 5,
+      "items": [
+        {
+          "letter": "S",
+          "word": "Specific",
+          "task": "Identify your peak productivity hours (morning, afternoon, evening?)",
+          "completed": false
+        },
+        {
+          "letter": "M",
+          "word": "Measurable",
+          "task": "Log what you accomplish in protected blocks for 3 days",
+          "completed": false
+        },
+        {
+          "letter": "A",
+          "word": "Achievable",
+          "task": "Remove friction from ONE daily task (setup takes 5 min, then automate)",
+          "completed": false
+        },
+        {
+          "letter": "R",
+          "word": "Relevant",
+          "task": "Connect this to a goal that matters (career growth, learning, health)",
+          "completed": false
+        },
+        {
+          "letter": "T",
+          "word": "Time-bound",
+          "task": "Implement by this Friday; measure results by next Friday",
+          "completed": false
+        }
+      ],
+      "follow_up_actions": [
+        "Share your friction audit with an accountability partner",
+        "Schedule recurring deep work blocks in your calendar (non-negotiable)",
+        "Reflect after one week: What changed in your output?"
+      ]
+    }
+  },
+  "quality_metrics": {
+    "summary_clarity": "high",
+    "actionability_score": 4.5,
+    "alignment_with_user_goal": "direct",
+    "output_diversity": "all 5 types generated"
+  }
+}
