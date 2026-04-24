@@ -13,7 +13,7 @@ The app takes user-provided video information and turns it into:
 - a visual learning map
 - a SMART-based to-do checklist
 
-<img width="1440" height="1040" alt="image" src="https://github.com/user-attachments/assets/c33231eb-601d-4931-b618-f39906b593b2" />
+<img width="1440" height="1200" alt="image" src="https://github.com/user-attachments/assets/2b99f37c-bc19-45d1-9818-b869a05bc8ec" />
 
 ## Problem It Solves
 
