@@ -13,6 +13,8 @@ The app takes user-provided video information and turns it into:
 - a visual learning map
 - a SMART-based to-do checklist
 
+<img width="1440" height="1040" alt="image" src="https://github.com/user-attachments/assets/c33231eb-601d-4931-b618-f39906b593b2" />
+
 ## Problem It Solves
 
 Online videos often contain valuable information, but it can be time-consuming to extract the most important ideas and turn them into action. TLDR solves this by creating a repeatable workflow for summarizing and organizing video content into useful learning outputs.
